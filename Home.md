@@ -17,31 +17,31 @@ This wiki aims to:
 
 ### Migration Strategy
 
-- [**Why Azure?**](FAQsAndTraining/WhyAzure.md) - Why we chose Azure as our platform for the future.
-- [**Migration Methodology**](Migrations/MigrationMethodology.md) - An overview of our approach, including the stages of assessment, design, execution, and release.
+- [**Why Azure?**](Why-Azure.md) - Why we chose Azure as our platform for the future.
+- [**Migration Methodology**](Migration-Methodology.md) - An overview of our approach, including the stages of assessment, design, execution, and release.
 
-### [Azure Services Catalog](FAQsAndTraining/AzureServicesCatalogue.md)
+### [Azure Services Catalog](Azure-Services-Catalog.md)
 
 - Detailed descriptions of Azure services relevant to Protective.
 - Use cases for each service in our context.
 - Local/Container development processes
 
-### [Development Best Practices in Azure](FAQsAndTraining/BestPractices/BestPracticesForAzureDevelopment.md)
+### [Development Best Practices in Azure](Best-Practices-For-Azure-Development.md)
 
 - Security practices.
 - Performance optimization.
 - Compliance and governance.
 
-### [FAQs](FAQsAndTraining/FAQs.md)
+### [FAQs](FAQs.md)
 
 - Commonly asked questions about migration, Azure usage, and best practices.
 
-### [Support and Collaboration](Migrations/SupportAndCollab.md)
+### [Support and Collaboration](Support-And-Collaboration.md)
 
 - Where to go for help while developing Protective applications for Azure.
 - Collaborative tools and platforms used within the team.
 
-### [Migration Projects](Migrations/Applications/index.md)
+### [Migration Projects](Application-Index.md)
 
 - List of active migration projects.
 - Summary of completed migration projects with project summary and lessons learned.

@@ -10,7 +10,7 @@ When coding in .NET for cloud deployment, particularly on platforms like Azure, 
 
 ## Use Azure Services Wisely
 
-Azure offers a wide array of services, including several that might perform overlapping functions. These services come with varying cost structures and performance characteristics. To determine the most suitable services for your specific application needs, please refer to the [Catalogue of Azure Services](../AzureServicesCatalogue.md).
+Azure offers a wide array of services, including several that might perform overlapping functions. These services come with varying cost structures and performance characteristics. To determine the most suitable services for your specific application needs, please refer to the [Catalogue of Azure Services](Azure-Services-Catalog.md).
 
 ## Configuration Management
 
@@ -35,18 +35,19 @@ Azure offers a wide array of services, including several that might perform over
   - For Machine-to-Machine (M2M) Authentication: Assign a client ID and client secret to both internal and external machine customers for secure authentication.
   - For External Human Customers: Utilize Microsoft Entra External ID (formerly known as Azure B2C) to manage accounts. These accounts will authenticate using standard OAuth protocols, ensuring a seamless and secure experience.
   - Internal Authentication: Internal Protective account holders should authenticate using a similar OAuth-based method with Microsoft Entra ID for consistency and security.
-  - Service-to-Service Authentication within Azure: Leverage [Azure Managed Identities and Service Connectors](ManagedIdentities.md) to authenticate services securely, removing the need for hardcoded credentials and simplifying credential management.
+  - Service-to-Service Authentication within Azure: Leverage [Azure Managed Identities and Service Connectors](Managed-Identities.md) to authenticate services securely, removing the need for hardcoded credentials and simplifying credential management.
 - **Secure Coding Practices:** All applications should be funneled through the Checkmarx scanner to ensure security best practices are being met. Consider making this step a PR gate to ensure that security is always considered as part of the code review process.
 
 ## Monitoring and Diagnostics
 
+- [**Logging:**](Logging.md) Properly instrument your code with logging using appropriate context and logging levels.
 - **Application Insights:** Integrate with Azure Monitoring/Application Insights for application performance monitoring, diagnostics, and analytics. However, consider using console or file-based logging when developing locally. This can be implemented using a configuration value.
 - **Correlation IDs:** Consider using a correlation ID for applications where information is passed from one application to another. This will allow tracking of a request in Azure Monitor from start to finish. The [CorrelationId](https://www.nuget.org/packages/CorrelationId/) library is useful for this task.
 
 ## Dependency Management
 
 - **Package Management:** Make use of Dependabot or other dependency management tools to ensure that vulnerable or deprecated dependencies are identified and remediated.
-- **Containerization:** The default approach for Protective is to containerize applications and deploy them via [Azure Container Applications](../AzureContainerApplications.md). This allows for less variability between local development and deployed instances and prvents "WOMM Certified" (Works on my Machine) challenges. For tips on how to setup and develop against containers, check out the **[How to develop locally in Containers wiki](HowToDevelopInContainers.md)**.
+- **Containerization:** The default approach for Protective is to containerize applications and deploy them via [Azure Container Applications](Azure-Container-Applications.md). This allows for less variability between local development and deployed instances and prvents "WOMM Certified" (Works on my Machine) challenges. For tips on how to setup and develop against containers, check out the **[How to develop locally in Containers wiki](How-To-Develop-In-Containers.md)**.
 
 ## Continuous Integration and Deployment (CI/CD)
 
